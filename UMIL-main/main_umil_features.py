@@ -1,6 +1,6 @@
 """Train and evaluate the feature-based UMIL workflow.
 
-This entry point is the adapted XD-Violence pipeline used in the coursework:
+This entry point is the adapted XD-Violence pipeline used for the final project experiments:
 pre-extracted I3D features are treated as bags of temporal segments, trained
 with video-level weak labels, and optionally connected to frozen CLIP text
 prototypes so the model can output semantic anomaly labels as well as anomaly

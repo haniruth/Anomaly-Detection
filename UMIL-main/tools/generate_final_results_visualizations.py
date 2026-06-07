@@ -1,8 +1,8 @@
 #!/usr/bin/env python
-"""Generate final coursework result visualizations.
+"""Generate final project result visualizations.
 
 Outputs are written under:
-    AML--Anomaly-Detection/final results/
+    output/final_results/
 
 The figures are qualitative/report artifacts. UCF uses frame-level labels.
 XD-Violence uses the current coarse segment labels produced from video-level

@@ -1,6 +1,6 @@
 # Verified Results
 
-These results are from the completed Surrey runs and the final MSc project report.
+These results are from completed experiment runs and the final MSc project report.
 
 | Model | Dataset | Metric | Result |
 | --- | --- | --- | ---: |

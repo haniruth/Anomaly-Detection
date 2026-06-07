@@ -1,5 +1,5 @@
 #!/usr/bin/env python
-"""Generate coursework-required feature and anomaly-score visualizations.
+"""Generate project feature and anomaly-score visualizations.
 
 The script uses the saved XD-Violence FeatureUMIL best-checkpoint results:
 
@@ -8,7 +8,7 @@ The script uses the saved XD-Violence FeatureUMIL best-checkpoint results:
 2. Per-video anomaly score curves over temporal feature segments.
 
 The XD run uses coarse repeated video labels at segment level. These plots are
-therefore suitable as qualitative coursework visualizations, not official
+therefore suitable as qualitative project visualizations, not official
 frame-level XD-Violence evaluation figures.
 """
 
@@ -419,7 +419,7 @@ def write_summary(args: argparse.Namespace, rows: list[dict], picks: list[tuple[
     summary_path = args.output_dir / "COURSEWORK_VISUALIZATION_SUMMARY.txt"
     labels = [int(row["label"]) for row in rows]
     with summary_path.open("w") as fout:
-        fout.write("Coursework visualization artifacts\n")
+        fout.write("Project visualization artifacts\n")
         fout.write("==================================\n\n")
         fout.write(f"Source score pickle: {args.score_pkl}\n")
         fout.write(f"Source checkpoint: {args.checkpoint}\n")
@@ -458,7 +458,7 @@ def main() -> None:
     write_embedding_csv(rows, umap_xy, tsne_xy, args.output_dir)
     write_summary(args, rows, picks)
 
-    print(f"wrote coursework visualizations to {args.output_dir}")
+    print(f"wrote project visualizations to {args.output_dir}")
 
 
 if __name__ == "__main__":

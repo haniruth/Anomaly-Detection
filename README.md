@@ -21,7 +21,7 @@ This repository contains my MSc Artificial Intelligence project on weakly superv
 | FeatureUMIL + CLIP text | XD-Violence | semantic mAP | 65.50% |
 | FeatureUMIL + CLIP text | XD-Violence | semantic top-1 | 76.00% |
 
-The XD-Violence metrics are coarse segment-level coursework metrics produced from pre-extracted I3D features and repeated video-level labels. They should not be compared directly with official frame-level XD-Violence leaderboard metrics.
+The XD-Violence metrics are coarse segment-level project metrics produced from pre-extracted I3D features and repeated video-level labels. They should not be compared directly with official frame-level XD-Violence leaderboard metrics.
 
 ## Repository Layout
 
