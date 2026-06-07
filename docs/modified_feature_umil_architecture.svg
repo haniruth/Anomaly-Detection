@@ -1,0 +1,172 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="920" viewBox="0 0 1600 920">
+<defs>
+<marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="strokeWidth"><path d="M1,1 L9,5 L1,9 Z" fill="#334155"/></marker>
+</defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<rect x="35" y="35" width="1530" height="850" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.8"/>
+<rect x="75" y="70" width="190" height="36" rx="18" fill="#dbeafe" stroke="#2563eb" stroke-width="1.6"/>
+<text x="170.0" y="93" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#111827" text-anchor="middle">1. Feature Input</text>
+<rect x="330" y="70" width="240" height="36" rx="18" fill="#dcfce7" stroke="#16a34a" stroke-width="1.6"/>
+<text x="450.0" y="93" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#111827" text-anchor="middle">2. Temporal Bag Dataset</text>
+<rect x="650" y="70" width="220" height="36" rx="18" fill="#f3e8ff" stroke="#7c3aed" stroke-width="1.6"/>
+<text x="760.0" y="93" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#111827" text-anchor="middle">3. FeatureUMIL</text>
+<rect x="1055" y="70" width="230" height="36" rx="18" fill="#ffedd5" stroke="#ea580c" stroke-width="1.6"/>
+<text x="1170.0" y="93" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#111827" text-anchor="middle">4. Weak Supervision</text>
+<rect x="1360" y="70" width="150" height="36" rx="18" fill="#fee2e2" stroke="#dc2626" stroke-width="1.6"/>
+<text x="1435.0" y="93" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#111827" text-anchor="middle">5. Outputs</text>
+<rect x="65" y="125" width="230" height="245" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="1.8"/>
+<rect x="65" y="125" width="230" height="42" rx="8" fill="#bfdbfe" stroke="none"/>
+<path d="M65,159 H295 V167 H65 Z" fill="#bfdbfe"/>
+<text x="180.0" y="152" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#111827" text-anchor="middle">XD I3D features</text>
+<text x="83" y="189" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" fill="#4b5563" text-anchor="start">Pre-extracted I3D RGB features</text>
+<text x="83" y="206" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" fill="#4b5563" text-anchor="start">replace the raw-frame input.</text>
+<text x="83" y="223" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" fill="#4b5563" text-anchor="start">Each feature step represents</text>
+<text x="83" y="240" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" fill="#4b5563" text-anchor="start">a temporal part of the video.</text>
+<text x="83" y="270" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" fill="#111827" text-anchor="start">Five RGB crops per clip</text>
+<text x="83" y="289" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" fill="#111827" text-anchor="start">...__0.npy to ...__4.npy</text>
+<text x="83" y="308" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" fill="#111827" text-anchor="start">Each crop: [T, 1024]</text>
+<text x="83" y="327" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" fill="#111827" text-anchor="start">T = temporal feature steps</text>
+<rect x="95" y="400" width="130" height="28" rx="4" fill="#ffffff" stroke="#2563eb" stroke-width="1.0"/>
+<rect x="120" y="409" width="130" height="28" rx="4" fill="#ffffff" stroke="#2563eb" stroke-width="1.0"/>
+<rect x="145" y="418" width="130" height="28" rx="4" fill="#ffffff" stroke="#2563eb" stroke-width="1.0"/>
+<rect x="170" y="427" width="130" height="28" rx="4" fill="#ffffff" stroke="#2563eb" stroke-width="1.0"/>
+<rect x="195" y="436" width="130" height="28" rx="4" fill="#ffffff" stroke="#2563eb" stroke-width="1.0"/>
+<text x="195" y="465" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" fill="#4b5563" text-anchor="middle">five-crop feature set</text>
+<rect x="330" y="125" width="270" height="315" rx="8" fill="#dcfce7" stroke="#16a34a" stroke-width="1.8"/>
+<rect x="330" y="125" width="270" height="42" rx="8" fill="#bbf7d0" stroke="none"/>
+<path d="M330,159 H600 V167 H330 Z" fill="#bbf7d0"/>
+<text x="465.0" y="152" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#111827" text-anchor="middle">Temporal bag dataset</text>
+<text x="348" y="189" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" fill="#4b5563" text-anchor="start">Converts each video feature</text>
+<text x="348" y="206" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" fill="#4b5563" text-anchor="start">sequence into a weakly labelled bag.</text>
+<text x="348" y="223" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" fill="#4b5563" text-anchor="start">The bag is sampled into fixed</text>
+<text x="348" y="240" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" fill="#4b5563" text-anchor="start">temporal segments for training.</text>
+<text x="348" y="270" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" fill="#111827" text-anchor="start">Reads XD feature lists</text>
+<text x="348" y="289" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" fill="#111827" text-anchor="start">Checks feature shapes</text>
+<text x="348" y="308" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" fill="#111827" text-anchor="start">Aligns crop lengths</text>
+<text x="348" y="327" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" fill="#111827" text-anchor="start">Samples 32 segments</text>
+<text x="348" y="346" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" fill="#111827" text-anchor="start">Uses video-level binary label</text>
+<rect x="350" y="500" width="230" height="140" rx="8" fill="#ffffff" stroke="#16a34a" stroke-width="1.8"/>
+<rect x="350" y="500" width="230" height="42" rx="8" fill="#bbf7d0" stroke="none"/>
+<path d="M350,534 H580 V542 H350 Z" fill="#bbf7d0"/>
+<text x="465.0" y="527" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#111827" text-anchor="middle">Balanced batches</text>
+<text x="368" y="564" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" fill="#4b5563" text-anchor="start">Reduces class imbalance during</text>
+<text x="368" y="581" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" fill="#4b5563" text-anchor="start">weak supervision.</text>
+<text x="368" y="611" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" fill="#111827" text-anchor="start">Normal + anomalous videos</text>
+<text x="368" y="630" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" fill="#111827" text-anchor="start">Mixed in each batch</text>
+<text x="368" y="649" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" fill="#111827" text-anchor="start">Improves training stability</text>
+<rect x="650" y="125" width="335" height="570" rx="9" fill="#f3e8ff" stroke="#7c3aed" stroke-width="2.0"/>
+<text x="675" y="160" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#111827" text-anchor="start">FeatureUMIL temporal model</text>
+<text x="675" y="188" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" fill="#4b5563" text-anchor="start">Adapted UMIL model for I3D feature sequences.</text>
+<text x="675" y="205" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" fill="#4b5563" text-anchor="start">Learns temporal context before segment prediction.</text>
+<text x="675" y="235" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" fill="#111827" text-anchor="start">Temporal 1D CNN + MLP heads</text>
+<text x="675" y="253" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" fill="#111827" text-anchor="start">Train input: [B, 2, 32, 1024]</text>
+<text x="675" y="271" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" fill="#111827" text-anchor="start">Eval input: [B, T, 1024]</text>
+<text x="675" y="289" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" fill="#111827" text-anchor="start">Embedding size: 512</text>
+<rect x="690" y="325" width="255" height="88" rx="8" fill="#ffffff" stroke="#7c3aed" stroke-width="1.8"/>
+<rect x="690" y="325" width="255" height="42" rx="8" fill="#ddd6fe" stroke="none"/>
+<path d="M690,359 H945 V367 H690 Z" fill="#ddd6fe"/>
+<text x="817.5" y="352" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#111827" text-anchor="middle">Input normalization</text>
+<text x="708" y="389" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" fill="#4b5563" text-anchor="start">Stabilizes I3D feature scale.</text>
+<text x="708" y="419" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" fill="#111827" text-anchor="start">LayerNorm(1024)</text>
+<rect x="690" y="440" width="255" height="88" rx="8" fill="#ffffff" stroke="#7c3aed" stroke-width="1.8"/>
+<rect x="690" y="440" width="255" height="42" rx="8" fill="#ddd6fe" stroke="none"/>
+<path d="M690,474 H945 V482 H690 Z" fill="#ddd6fe"/>
+<text x="817.5" y="467" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#111827" text-anchor="middle">Projection</text>
+<text x="708" y="504" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" fill="#4b5563" text-anchor="start">Maps features into model</text>
+<text x="708" y="521" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" fill="#4b5563" text-anchor="start">embedding space.</text>
+<text x="708" y="551" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" fill="#111827" text-anchor="start">Linear 1024 -&gt; 512</text>
+<text x="708" y="570" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" fill="#111827" text-anchor="start">GELU activation</text>
+<rect x="690" y="555" width="255" height="120" rx="8" fill="#ffffff" stroke="#7c3aed" stroke-width="1.8"/>
+<rect x="690" y="555" width="255" height="42" rx="8" fill="#ddd6fe" stroke="none"/>
+<path d="M690,589 H945 V597 H690 Z" fill="#ddd6fe"/>
+<text x="817.5" y="582" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#111827" text-anchor="middle">TemporalAggregator</text>
+<text x="708" y="619" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" fill="#4b5563" text-anchor="start">Multi-dilation temporal convolution</text>
+<text x="708" y="636" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" fill="#4b5563" text-anchor="start">captures local and wider patterns.</text>
+<text x="708" y="666" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" fill="#111827" text-anchor="start">Conv1D k=3, dilation 1/2/4</text>
+<text x="708" y="685" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" fill="#111827" text-anchor="start">1x1 Conv fuse</text>
+<text x="708" y="704" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" fill="#111827" text-anchor="start">BatchNorm + GELU + Dropout</text>
+<text x="708" y="723" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" fill="#111827" text-anchor="start">Residual connection</text>
+<line x1="817" y1="413" x2="817" y2="440" stroke="#7c3aed" stroke-width="2.2" marker-end="url(#arrow)"/>
+<line x1="817" y1="528" x2="817" y2="555" stroke="#7c3aed" stroke-width="2.2" marker-end="url(#arrow)"/>
+<rect x="680" y="735" width="250" height="115" rx="8" fill="#fee2e2" stroke="#dc2626" stroke-width="1.8"/>
+<rect x="680" y="735" width="250" height="42" rx="8" fill="#fecaca" stroke="none"/>
+<path d="M680,769 H930 V777 H680 Z" fill="#fecaca"/>
+<text x="805.0" y="762" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#111827" text-anchor="middle">Anomaly head</text>
+<text x="698" y="799" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" fill="#4b5563" text-anchor="start">Predicts normal/anomalous</text>
+<text x="698" y="816" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" fill="#4b5563" text-anchor="start">evidence per segment.</text>
+<text x="698" y="846" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" fill="#111827" text-anchor="start">Dropout -&gt; Linear 512 -&gt; 256</text>
+<text x="698" y="865" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" fill="#111827" text-anchor="start">GELU -&gt; Dropout -&gt; Linear 2</text>
+<text x="698" y="884" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" fill="#111827" text-anchor="start">Segment logits</text>
+<rect x="960" y="735" width="255" height="115" rx="8" fill="#ffedd5" stroke="#ea580c" stroke-width="1.8"/>
+<rect x="960" y="735" width="255" height="42" rx="8" fill="#fed7aa" stroke="none"/>
+<path d="M960,769 H1215 V777 H960 Z" fill="#fed7aa"/>
+<text x="1087.5" y="762" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#111827" text-anchor="middle">Cluster head</text>
+<text x="978" y="799" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" fill="#4b5563" text-anchor="start">Auxiliary branch for clustering</text>
+<text x="978" y="816" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" fill="#4b5563" text-anchor="start">and pseudo-label refinement.</text>
+<text x="978" y="846" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" fill="#111827" text-anchor="start">Same MLP structure</text>
+<text x="978" y="865" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" fill="#111827" text-anchor="start">Auxiliary segment logits</text>
+<text x="978" y="884" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" fill="#111827" text-anchor="start">Supports UMIL refinement</text>
+<path d="M800,675 C800,700 800,715 800,735" fill="none" stroke="#7c3aed" stroke-width="2.2" marker-end="url(#arrow)"/>
+<path d="M875,675 C940,710 1020,710 1060,735" fill="none" stroke="#7c3aed" stroke-width="2.2" marker-end="url(#arrow)"/>
+<rect x="1055" y="125" width="270" height="365" rx="8" fill="#ffedd5" stroke="#ea580c" stroke-width="1.8"/>
+<rect x="1055" y="125" width="270" height="42" rx="8" fill="#fed7aa" stroke="none"/>
+<path d="M1055,159 H1325 V167 H1055 Z" fill="#fed7aa"/>
+<text x="1190.0" y="152" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#111827" text-anchor="middle">Weakly supervised losses</text>
+<text x="1073" y="189" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" fill="#4b5563" text-anchor="start">Uses video-level labels while learning</text>
+<text x="1073" y="206" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" fill="#4b5563" text-anchor="start">segment-level anomaly scores.</text>
+<text x="1073" y="223" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" fill="#4b5563" text-anchor="start">The highest-scoring segment drives</text>
+<text x="1073" y="240" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" fill="#4b5563" text-anchor="start">the MIL objective.</text>
+<text x="1073" y="270" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" fill="#111827" text-anchor="start">Video-level label only</text>
+<text x="1073" y="289" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" fill="#111827" text-anchor="start">MIL max-segment CE</text>
+<text x="1073" y="308" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" fill="#111827" text-anchor="start">max-min margin loss</text>
+<text x="1073" y="327" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" fill="#111827" text-anchor="start">weak/strong consistency</text>
+<text x="1073" y="346" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" fill="#111827" text-anchor="start">cluster consistency</text>
+<text x="1073" y="365" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" fill="#111827" text-anchor="start">smoothness + sparsity</text>
+<text x="1073" y="384" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" fill="#111827" text-anchor="start">RTFM magnitude loss</text>
+<rect x="1055" y="540" width="270" height="230" rx="8" fill="#ffffff" stroke="#ea580c" stroke-width="1.8"/>
+<rect x="1055" y="540" width="270" height="42" rx="8" fill="#fed7aa" stroke="none"/>
+<path d="M1055,574 H1325 V582 H1055 Z" fill="#fed7aa"/>
+<text x="1190.0" y="567" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#111827" text-anchor="middle">UMIL refinement</text>
+<text x="1073" y="604" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" fill="#4b5563" text-anchor="start">Builds pseudo labels from prediction</text>
+<text x="1073" y="621" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" fill="#4b5563" text-anchor="start">history and uncertainty.</text>
+<text x="1073" y="638" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" fill="#4b5563" text-anchor="start">Confident segment labels refine</text>
+<text x="1073" y="655" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" fill="#4b5563" text-anchor="start">the cluster branch.</text>
+<text x="1073" y="685" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" fill="#111827" text-anchor="start">Store score history</text>
+<text x="1073" y="704" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" fill="#111827" text-anchor="start">Build pseudo labels</text>
+<text x="1073" y="723" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" fill="#111827" text-anchor="start">Estimate uncertainty</text>
+<text x="1073" y="742" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" fill="#111827" text-anchor="start">Select confident segments</text>
+<text x="1073" y="761" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" fill="#111827" text-anchor="start">Cluster + compatibility losses</text>
+<rect x="1360" y="125" width="160" height="255" rx="8" fill="#fee2e2" stroke="#dc2626" stroke-width="1.8"/>
+<rect x="1360" y="125" width="160" height="42" rx="8" fill="#fecaca" stroke="none"/>
+<path d="M1360,159 H1520 V167 H1360 Z" fill="#fecaca"/>
+<text x="1440.0" y="152" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#111827" text-anchor="middle">Outputs</text>
+<text x="1378" y="189" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" fill="#4b5563" text-anchor="start">Produces segment-level anomaly</text>
+<text x="1378" y="206" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" fill="#4b5563" text-anchor="start">evidence for each video.</text>
+<text x="1378" y="223" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" fill="#4b5563" text-anchor="start">Scores support later metrics</text>
+<text x="1378" y="240" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" fill="#4b5563" text-anchor="start">and visualization.</text>
+<text x="1378" y="270" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" fill="#111827" text-anchor="start">Normal/anomaly logits</text>
+<text x="1378" y="289" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" fill="#111827" text-anchor="start">Segment anomaly scores</text>
+<text x="1378" y="308" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" fill="#111827" text-anchor="start">One score per segment</text>
+<rect x="1360" y="465" width="165" height="310" rx="8" fill="#f8fafc" stroke="#334155" stroke-width="1.8"/>
+<rect x="1360" y="465" width="165" height="42" rx="8" fill="#e5e7eb" stroke="none"/>
+<path d="M1360,499 H1525 V507 H1360 Z" fill="#e5e7eb"/>
+<text x="1442.5" y="492" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#111827" text-anchor="middle">Notation</text>
+<text x="1378" y="529" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="400" fill="#111827" text-anchor="start">B = batch size</text>
+<text x="1378" y="548" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="400" fill="#111827" text-anchor="start">T = full temporal length</text>
+<text x="1378" y="567" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="400" fill="#111827" text-anchor="start">N = segment count</text>
+<text x="1378" y="586" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="400" fill="#111827" text-anchor="start">32 = sampled segments</text>
+<text x="1378" y="605" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="400" fill="#111827" text-anchor="start">1024 = I3D dimension</text>
+<text x="1378" y="624" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="400" fill="#111827" text-anchor="start">512 = embedding dimension</text>
+<text x="1378" y="643" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="400" fill="#111827" text-anchor="start">CE = cross entropy</text>
+<text x="1378" y="662" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="400" fill="#111827" text-anchor="start">MIL = multiple instance learning</text>
+<text x="1378" y="681" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="400" fill="#111827" text-anchor="start">UMIL = uncertainty-aware MIL</text>
+<text x="1378" y="700" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="400" fill="#111827" text-anchor="start">RTFM = robust temporal feature magnitude</text>
+<line x1="295" y1="250" x2="330" y2="250" stroke="#334155" stroke-width="2.4" marker-end="url(#arrow)"/>
+<line x1="600" y1="250" x2="650" y2="250" stroke="#334155" stroke-width="2.4" marker-end="url(#arrow)"/>
+<line x1="985" y1="250" x2="1055" y2="250" stroke="#334155" stroke-width="2.4" marker-end="url(#arrow)"/>
+<line x1="1325" y1="250" x2="1360" y2="250" stroke="#334155" stroke-width="2.4" marker-end="url(#arrow)"/>
+<path d="M580,570 C640,530 620,420 650,360" fill="none" stroke="#16a34a" stroke-width="2.2" marker-end="url(#arrow)" stroke-dasharray="7 7"/>
+<path d="M1215,735 C1145,835 1040,850 960,850" fill="none" stroke="#ea580c" stroke-width="2.1" marker-end="url(#arrow)" stroke-dasharray="7 7"/>
+<path d="M1185,770 C1185,650 1185,565 1185,490" fill="none" stroke="#ea580c" stroke-width="2.1" marker-end="url(#arrow)" stroke-dasharray="7 7"/>
+<path d="M1180,490 C1180,510 1180,525 1180,540" fill="none" stroke="#ea580c" stroke-width="2.1" marker-end="url(#arrow)"/>
+</svg>

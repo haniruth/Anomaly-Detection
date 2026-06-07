@@ -1,0 +1,25 @@
+DATA:
+  FEATURE_ROOT: data/i3d-features
+  TRAIN_FILE: labels/XD_rgb_train_i3d.txt
+  TEST_FILE: labels/XD_rgb_test_i3d.txt
+  MODALITY: RGB
+  FEATURE_CROPS: 5
+  FEATURE_DIM: 1024
+  NUM_SEGMENTS: 32
+MODEL:
+  ARCH: feature_umil
+  EMBED_DIM: 512
+  USE_TEXT_LABELS: true
+  CLIP_PRETRAINED: k400_32_8.pth
+  TEXT_LABEL_FILE: labels/xd_text_labels.csv
+  SEMANTIC_PROMPT_TEMPLATE: "a video of {}"
+TRAIN:
+  EPOCHS: 50
+  UMIL_EPOCH: 35
+  BATCH_SIZE: 16
+  NUM_WORKERS: 2
+  LR: 0.0001
+  WEIGHT_DECAY: 0.00005
+  W_SEMANTIC: 0.05
+TEST:
+  METRIC: AP

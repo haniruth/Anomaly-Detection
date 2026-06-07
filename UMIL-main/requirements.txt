@@ -1,0 +1,17 @@
+# For the WSL2 RTX 50-series workflow, use tools/setup_umil_wsl2.sh.
+# The small mmcv subset used by UMIL is provided by the local mmcv/ shim.
+numpy==1.26.4
+pandas
+yacs
+pyyaml
+opencv-python-headless
+decord
+ftfy
+einops
+termcolor
+timm==0.4.12
+regex
+tqdm
+scipy
+scikit-learn
+matplotlib

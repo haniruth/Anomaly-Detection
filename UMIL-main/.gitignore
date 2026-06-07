@@ -1,0 +1,7 @@
+output/
+*.pth
+*.pt
+*.pkl
+labels/UCF_smoke_*.txt
+__pycache__/
+*.pyc
