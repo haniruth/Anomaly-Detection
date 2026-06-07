@@ -58,4 +58,4 @@ DATA_ROOT=data/UCF PRETRAINED=k400_32_8.pth bash tools/run_umil_ucf.sh
 
 ## Notes
 
-This repository is prepared as a clean public research artifact for PhD applications. Raw datasets, full checkpoints, raw pickle outputs, personal scratch paths, and copied remote directories are intentionally excluded.
+This repository is prepared as a clean public research artifact. Raw datasets, full checkpoints, raw pickle outputs, and remote directories are intentionally excluded.
